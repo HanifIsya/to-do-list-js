@@ -1,0 +1,30 @@
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Javascript Logic</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+    <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
+
+        <h1 class="text-2xl font-bold text-gray-800 mb-4 text-center">📝 To-Do List Hanif</h1>
+        <div class="flex gap-2 mb-6">
+            <input type="text" id="input-tugas" placeholder="Tulis tugas baru..."
+            class="w-full border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:border-blue-500">
+
+
+            <button id="btn-tambah"
+            class="bg-blue-500 text-white px-4 py-2 rounded-lg font-bold hover:bg-blue-600 active:scale-95 transition">
+        +</button>
+
+        </div>
+        <ul id="list-tugas" class="space-y-2">
+
+        </ul>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
